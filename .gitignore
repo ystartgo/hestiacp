@@ -52,3 +52,24 @@ npm-debug.log
 # Python
 __pycache__/
 *.pyc
+
+# Local secrets & private deployment files
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.csr
+*.kdbx
+id_rsa*
+id_ed25519*
+*credentials*
+*.secret
+*.token
+*.sql
+*.dump
+*.bak
+.ssh/
+user/config.php
